@@ -1,7 +1,7 @@
 ---
 title: "Buroguru 配置指南：自定義你的部落格"
 description: "完整的 Buroguru 配置教學，讓你輕鬆自定義部落格的外觀、功能和內容設定。"
-thumbnail: "/images/posts/d48e4b76-8bf1-4ffa-8222-1597e36d28c3.png"
+thumbnail: "/images/posts/48451c28-b82a-4de2-8bd7-305752a2d7cf.png"
 date: "2025-06-26"
 tags: ["tutorial"]
 ---
