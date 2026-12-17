@@ -1,7 +1,7 @@
 ---
 title: "Get Started: Setup your blog in 10 minutes "
 description: "Tutorial of setting up your own Buroguru."
-thumbnail: "/images/posts/421b38c6-21e7-4f1d-be42-218b90772238.png"
+thumbnail: "/images/posts/2f11d9db-30a8-49f5-949a-3c133197a085.png"
 date: "2025-06-22"
 tags: ["tutorial"]
 ---
@@ -45,38 +45,38 @@ To allow Buroguru to access your Notion database, you need to create a Notion In
 	Go to [Notion Integration](https://www.notion.so/profile/integrations) and click ‘Add Integration’, select the workspace where your database is located, and give your integration a name like ‘blog’, the logo is not required.
 
 
-	![image.png](/images/posts/ba9d3e55-af60-4849-8b60-304443cbb05c.png)
+	![image.png](/images/posts/7fc101dd-58ba-48df-899e-5dd5815b8fa2.png)
 
 2. Update the capabilities
 
 	Click the new added integration, In the **Content Capabilities** section, at least toggle **Read content.**
 
 
-	![image.png](/images/posts/b456c71a-faa7-4e92-ac50-9a6cf9b82353.png)
+	![image.png](/images/posts/1e124530-0494-49af-8ec6-5a38a38dc62f.png)
 
 3. Copy Notion token
 
 	After creating it, you’ll see a field labeled **`Internal Integration Token`**. Copy this token, we’ll use it later.
 
 
-	![image.png](/images/posts/9b9f2179-cace-4915-accb-68e311e2efa6.png)
+	![image.png](/images/posts/baa06d0b-aea7-417b-9837-5cbf1c2567e2.png)
 
 4. Add connection
 
 	Go back to the Notion database you create earlier in “full page”, click the three dots in the top right, then on the bottom, click **Connections** and select the integration just added.
 
 
-	![image.png](/images/posts/76d48701-3c42-4446-819e-46767aa55712.png)
+	![image.png](/images/posts/11e961a3-ec4b-4fa6-9eab-3f23bb1e0978.png)
 
 
-	![image.png](/images/posts/2fefd24b-391d-4cc3-8449-8c27f88f512a.png)
+	![image.png](/images/posts/57f82c95-4a1f-4423-9c58-4104db823800.png)
 
 5. Copy database id
 
 	Click **Share** button on the top right, and click **Copy Link,** and you’ll get a link like [`https://www.notion.so/wusandwitch-notes/212d51c8314480ca8d4ffa62487XXXXXX?v=212d51c8314480a89fea000cXXXXXX&source=copy_link`](https://www.notion.so/wusandwitch-notes/212d51c8314480ca8d4ffa624873e734?v=212d51c8314480a89fea000c43f4e73f) .
 
 
-	![image.png](/images/posts/369febeb-dc9d-44b8-b8e7-b9d3690b2728.png)
+	![image.png](/images/posts/d122ba29-e2cf-4fc4-a94b-9d2fec8595e5.png)
 
 
 	And the `Database ID` will be the first id (the one before `?`), the one in the example will be  [`212d51c8314480ca8d4ffa62487XXXXXX`](https://www.notion.so/wusandwitch-notes/212d51c8314480ca8d4ffa624873e734?v=212d51c8314480a89fea000c43f4e73f)```, and keep it, we'll also use it later.
@@ -92,7 +92,7 @@ Once the Notion integration is ready, you can fork the Buroguru repository to yo
 	Go to [https://github.com/WuSandWitch/Buroguru](https://github.com/WuSandWitch/Buroguru) and click **Fork.**
 
 
-	![image.png](/images/posts/50ff1c89-4972-422f-9f6b-ae08585e47fc.png)
+	![image.png](/images/posts/9a02788f-aeb5-4f28-87e3-03e688369e8e.png)
 
 
 	Give the repository you like, like `WuSandWitch-Blog`
@@ -102,22 +102,22 @@ Once the Notion integration is ready, you can fork the Buroguru repository to yo
 	After clone, go to **Setting**, and then **Secrets and variables**, go to **Action,** and add the “Repository Secrets”, by clicking **New repository secret.**
 
 
-	![image.png](/images/posts/23b84c4f-f208-4154-a5ce-3bb93f51f4b9.png)
+	![image.png](/images/posts/06a4e2c4-683b-4d48-984a-a70ebe254fbe.png)
 
 
-	![image.png](/images/posts/2df7a14b-3ea3-4a43-9871-8c31fd516b84.png)
+	![image.png](/images/posts/5ec5e37a-458a-4a9a-ae65-ada0451c0a5f.png)
 
 
 	Now add two secret, one is `NOTION_TOKEN`, which is the Notion Integration token we just keep.
 
 
-	![image.png](/images/posts/9cd0105c-8124-4e47-8096-792edb9512ad.png)
+	![image.png](/images/posts/673e54e3-e0ea-480b-8190-940a1b7910f1.png)
 
 
 	And another one is `NOTION_DATABASE_ID` which is the blog database id we just keep.
 
 
-	![image.png](/images/posts/19278a75-8faf-41c9-8ec3-5adb4b68b970.png)
+	![image.png](/images/posts/38ef3533-bc73-437d-9cf0-2eea5669c91f.png)
 
 
 ## Step 4: Deploy to Vercel
@@ -129,16 +129,16 @@ With your GitHub repository ready and secrets configured, it’s time to deploy 
 After logging in, click **+ Add New Project**, then select your forked repo (e.g., `WuSandWitch-Blog`).
 
 
-![image.png](/images/posts/e0584d98-4646-4add-b83d-43b04def23dd.png)
+![image.png](/images/posts/9edf07ed-b014-44a8-8af3-effdb3bdf707.png)
 
 
-![image.png](/images/posts/26ac2745-b703-4c63-9901-da4494b5773f.png)
+![image.png](/images/posts/459998d3-0654-4472-beea-aa4c00674b80.png)
 
 
 And with that, your blog should be welly deploy after you hit **Deploy. Congrats.**
 
 
-![image.png](/images/posts/8301bdd8-bc88-443c-b5fa-99f24d563115.png)
+![image.png](/images/posts/e3639638-0ce9-4ff8-b055-880e409b82e7.png)
 
 
 # Next Step
