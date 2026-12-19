@@ -1,12 +1,12 @@
 ---
 title: "Buroguru Configuration Guide: Customize Your Blog"
 description: "Complete guide to Buroguru configuration, learn how to easily customize your blog's appearance, features, and content settings."
-thumbnail: "/images/posts/09875768-0290-4a0f-ae17-c90e7ecd48bf.png"
+thumbnail: "/images/posts/f5659bc0-501f-4b51-a5b4-382124f83f72.png"
 date: "2025-06-26"
 tags: ["tutorial"]
 ---
 
-![image.png](/images/posts/79c299c6-05ea-4921-a7a2-89274efac621.png)
+![image.png](/images/posts/c1c90d43-6869-4ae2-8e9a-1d8825670932.png)
 
 
 # Buroguru Configuration Guide: Customize Your Blog
