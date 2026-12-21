@@ -1,7 +1,7 @@
 ---
 title: "快速開始：用十分鐘設定你的部落格"
 description: "設定你的 Buroguru 教學"
-thumbnail: "/images/posts/e568bbbc-1e8a-4623-b8dc-1588cf663991.png"
+thumbnail: "/images/posts/15735f79-cc07-4c50-ae74-d4004349ff64.png"
 date: "2025-06-22"
 tags: ["tutorial"]
 ---
@@ -45,31 +45,31 @@ tags: ["tutorial"]
 	前往 [Notion Integration 頁面](https://www.notion.so/profile/integrations)，點選「Add Integration」，選擇資料庫所在的 workspace，並輸入名稱，例如 `blog`，logo 可略。
 
 
-	![image.png](/images/posts/a527146f-4d56-4367-a0de-c709aceb1692.png)
+	![image.png](/images/posts/ab665c27-5173-40d7-bcdc-ab99089ea1ff.png)
 
 2. 開啟權限
 
 	點進剛新增的 Integration，在 **Content Capabilities** 區塊中，至少開啟 **Read content** 權限。
 
 
-	![image.png](/images/posts/6836c4ae-450f-43c2-84f4-d25e76e9fa2e.png)
+	![image.png](/images/posts/dbdae278-0e9f-453a-bc62-6506e4d1837b.png)
 
 3. 複製 Notion token
 
 	建立後你會看到 **Internal Integration Token**，請複製這個 Token，稍後會使用。
 
 
-	![image.png](/images/posts/a7ebb557-af4d-49b2-8f2b-bef94164bc67.png)
+	![image.png](/images/posts/223bb6fb-dd3b-4368-8141-169012168e2f.png)
 
 4. 加入資料庫連線
 
 	回到你剛剛建立的 Notion 資料庫（需為 full page），點右上角三點 → 選擇 **Connections**，並選擇剛剛建立的 Integration。
 
 
-	![image.png](/images/posts/cf445f0b-d30c-4f08-acb2-9ba55b4253fb.png)
+	![image.png](/images/posts/5110beeb-cc8a-468e-bf60-aaf285d531e1.png)
 
 
-	![image.png](/images/posts/9b5bbd78-32f5-40eb-8319-74ff82a4a727.png)
+	![image.png](/images/posts/4bd0e76e-21d8-47cb-92c2-64198f7518be.png)
 
 5. 複製資料庫 ID
 
@@ -79,7 +79,7 @@ tags: ["tutorial"]
 	[`https://www.notion.so/wusandwitch-notes/212d51c8314480ca8d4ffa62487XXXXXX?v=...`](https://www.notion.so/212d51c8314480ca8d4ffa624873e734)
 
 
-	![image.png](/images/posts/d4d5e58d-301c-4782-88a9-19e8a4840c2f.png)
+	![image.png](/images/posts/fedb09fe-8cce-44be-badd-40d7943a2544.png)
 
 
 	`Database ID` 就是 `?` 前的那段 ID，例如上方範例為 `212d51c8314480ca8d4ffa62487XXXXXX`，請記下來，等等會用到。
@@ -98,29 +98,29 @@ tags: ["tutorial"]
 	替你的 repo 命名，例如 `WuSandWitch-Blog` 。
 
 
-	![image.png](/images/posts/39a80e7e-0d95-48f8-8736-331cac215e75.png)
+	![image.png](/images/posts/41fa3d5d-6b92-4d7c-a084-dd6bf0df9b5a.png)
 
 2. 設定 GitHub Secrets / Notion Token
 
 	Fork 完成後，前往 **Settings → Secrets and variables → Actions**，然後點選 **New repository secret**
 
 
-	![image.png](/images/posts/178df305-c16e-4471-94d1-22083bae6471.png)
+	![image.png](/images/posts/f2b6e24d-f4e5-4f15-b02c-2be792439b96.png)
 
 
-	![image.png](/images/posts/b9191122-44b7-47cd-812f-1f5153fce150.png)
+	![image.png](/images/posts/c22b472c-74c4-43ca-85b8-7158fe75e23f.png)
 
 
 	新增一個名稱為 `NOTION_TOKEN` 的 Secret，值為剛剛複製的 Notion Integration Token。
 
 
-	![image.png](/images/posts/8026bd7a-a8dd-4655-b462-34a33c13e320.png)
+	![image.png](/images/posts/dc5f1fb0-4bfa-4398-bd23-3057e1f9d09f.png)
 
 
 	再新增一個 Secret 名稱為 `NOTION_DATABASE_ID`，值為你剛剛記下的資料庫 ID。
 
 
-	![image.png](/images/posts/a2f70f7e-63a7-4bad-a520-a425be30a981.png)
+	![image.png](/images/posts/6ccc0b66-472e-4c36-936c-774d4929deeb.png)
 
 
 ## Step 4：部署到 Vercel
@@ -132,16 +132,16 @@ tags: ["tutorial"]
 登入後，點選 **+ Add New Project**，然後選擇你 fork 的 repo（例如 `WuSandWitch-Blog`）
 
 
-![image.png](/images/posts/4f9a5000-b025-40e7-9962-47c161909701.png)
+![image.png](/images/posts/e87492fe-be73-4cc1-a457-ddc6db9798ea.png)
 
 
-![image.png](/images/posts/653606c9-4803-4d2c-939e-4fac9285e0cc.png)
+![image.png](/images/posts/731bf3ee-f8cd-4c4f-9c56-b13749ef010e.png)
 
 
 按下 **Deploy** 即可部署，幾秒鐘後你的部落格就會正式上線！
 
 
-![image.png](/images/posts/226fe4ed-b1c7-4bbe-9643-fa7a95ffac14.png)
+![image.png](/images/posts/fa7ff3cd-f326-43d5-8f9f-175be261e426.png)
 
 
 ## 下一步：個人化你的部落格
