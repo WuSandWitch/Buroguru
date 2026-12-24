@@ -1,7 +1,7 @@
 ---
 title: "What is Buroguru?"
 description: "Introduction of Buroguru - a blog framework that use Notion as CMS"
-thumbnail: "/images/posts/acc006a3-9354-4914-9b52-51d04936828c.png"
+thumbnail: "/images/posts/92174261-91bc-4ca8-8d5b-17fddfdb647f.png"
 date: "2025-06-23"
 tags: ["intro"]
 ---
